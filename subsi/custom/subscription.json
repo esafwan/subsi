@@ -1,0 +1,13 @@
+{
+  "custom_fields": [
+    {
+      "dt": "Subscription",
+      "fieldname": "vehicles",
+      "fieldtype": "Table",
+      "options": "Subscription Vehicle",
+      "label": "Vehicles",
+      "insert_after": "party",
+      "in_list_view": 1
+    }
+  ]
+}

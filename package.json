@@ -1,0 +1,13 @@
+{
+  "name": "subsi",
+  "version": "1.0.0",
+  "description": "Subscription Vehicle Management for Frappe",
+  "scripts": {
+    "dev": "cd frontend && yarn dev",
+    "build": "cd frontend && yarn build",
+    "postinstall": "cd frontend && yarn install && yarn build"
+  },
+  "keywords": ["frappe", "subscription", "vehicle"],
+  "author": "Safwan",
+  "license": "MIT"
+}
